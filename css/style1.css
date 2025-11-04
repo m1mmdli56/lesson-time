@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  border: 8px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle, #1c2841 60%, #141e30);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+.number {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  transform: rotate(var(--rot));
+}
+.number span {
+  display: inline-block;
+  transform: rotate(calc(-1 * var(--rot)));
+}
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(0deg);
+  border-radius: 6px;
+}
+
+.hour {
+  width: 6px;
+  height: 70px;
+  background: linear-gradient(180deg, #7b68ee, #4b6cb7);
+}
+
+.minute {
+  width: 4px;
+  height: 100px;
+  background: linear-gradient(180deg, #00d4ff, #182848);
+}
+
+.second {
+  width: 2px;
+  height: 110px;
+  background: #ff6363;
+}
+
+.center {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  border-radius: 50%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* 🔹 Keçid düyməsi stili */
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #7b68ee, #4b6cb7);
+}

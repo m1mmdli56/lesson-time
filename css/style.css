@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.clock {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.time {
+  font-size: 80px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.date {
+  margin-top: 10px;
+  font-size: 20px;
+  opacity: 0.85;
+}
+
+/* 🔹 Keçid düyməsi stili */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #7b68ee, #4b6cb7);
+}
